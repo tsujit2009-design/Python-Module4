@@ -12,7 +12,21 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 
+Source file: [Question-4.py](Question-4.py)
+
+```python
+list1 = [10, 20, 30, 40]
+
+try:
+    print("Element at index 5:", list1[5])
+except IndexError:
+    print("You're out of list range")
+```
 
 ## Output
 
+![Question-4 Output](screenshots/Question-4.png)
+
 ## Result
+
+Thus, the Python program to handle an `IndexError` using `try...except` was executed and verified successfully.
